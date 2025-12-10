@@ -1,0 +1,25 @@
+# BIG DATA (NEVER PUSH THESE)
+*.csv
+*.jsonl
+*.pkl
+*.npy
+*.npz
+*.pt
+*.bin
+*.h5
+*.gz
+*.zip
+*.parquet
+
+# Embedded data
+data/
+db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+.elasticenv

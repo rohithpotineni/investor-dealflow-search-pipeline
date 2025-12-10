@@ -1,0 +1,4 @@
+[project]
+name = "Local-ES-Investor-Agent"
+version = "1.0"
+description = "Fully local ES investor search"
